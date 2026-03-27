@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CETPRO Público Huaral</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+}
+
+/* HEADER */
+header {
+    background-color: #007BFF;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* MENU */
+nav {
+    background-color: #0056b3;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* SECCIONES */
+section {
+    padding: 30px;
+}
+
+/* TITULOS */
+h2 {
+    color: #0056b3;
+}
+
+/* TARJETAS */
+.card {
+    background: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+/* FORMULARIO */
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+}
+
+button {
+    background-color: #007BFF;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* FOOTER */
+footer {
+    background-color: #007BFF;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>CETPRO Público Huaral</h1>
+    <p>Formando profesionales técnicos para el futuro</p>
+</header>
+
+<nav>
+    <a href="#descripcion">Descripción</a>
+    <a href="#especialidades">Especialidades</a>
+    <a href="#horarios">Horarios</a>
+    <a href="#inscripcion">Inscripción</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<!-- DESCRIPCIÓN -->
+<section id="descripcion">
+    <h2>Descripción de la Institución</h2>
+    <p>
+        El CETPRO Público Huaral es una institución educativa dedicada a la formación 
+        técnica productiva, brindando oportunidades de desarrollo a jóvenes y adultos. 
+        Ofrecemos programas actualizados que responden a las necesidades del mercado laboral, 
+        formando estudiantes con habilidades prácticas y valores.
+    </p>
+</section>
+
+<!-- ESPECIALIDADES -->
+<section id="especialidades">
+    <h2>Especialidades</h2>
+    <div class="grid">
+        <div class="card">💻 Plataformas y Servicios de TI</div>
+        <div class="card">💄 Cosmetología</div>
+        <div class="card">🧵 Textilería</div>
+        <div class="card">🔥 Soldadura</div>
+        <div class="card">⚡ Electricidad</div>
+    </div>
+</section>
+
+<!-- HORARIOS -->
+<section id="horarios">
+    <h2>Horarios</h2>
+    <div class="card">
+        <p><strong>Lunes a Viernes:</strong> 7:30 AM - 12:30 PM</p>
+        <p><strong>Turno Tarde:</strong> 1:00 PM - 6:00 PM</p>
+        <p><strong>Sábados:</strong> 8:00 AM - 1:00 PM</p>
+    </div>
+</section>
+
+<!-- INSCRIPCIÓN -->
+<section id="inscripcion">
+    <h2>Formulario de Inscripción</h2>
+
+    <form>
+        <input type="text" placeholder="Nombre completo" required>
+        <input type="number" placeholder="DNI" required>
+        <input type="email" placeholder="Correo electrónico" required>
+
+        <select required>
+            <option value="">Seleccione especialidad</option>
+            <option>Plataformas y Servicios de TI</option>
+            <option>Cosmetología</option>
+            <option>Textilería</option>
+            <option>Soldadura</option>
+            <option>Electricidad</option>
+        </select>
+
+        <button type="submit">Inscribirse</button>
+    </form>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+    <h2>Contacto</h2>
+    <div class="card">
+        <p>📷 Instagram: Cetpropublicohuaral_</p>
+        <p>📘 Facebook: CETPRO Público Huaral</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 CETPRO Público Huaral - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
